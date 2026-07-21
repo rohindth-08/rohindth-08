@@ -1,81 +1,27 @@
 # 👋 Hi, I'm Rohindth S N
 
-🚀 **AI & Data Science Student | Generative AI | Agentic AI | Machine Learning | Data Analytics**
+🚀 AI & Data Science Student passionate about **Generative AI, Agentic AI, Machine Learning, and Data Analytics**.
 
-I'm a B.Tech student in Artificial Intelligence & Data Science passionate about building intelligent AI applications that solve real-world business problems.
+### 🌱 Currently Learning
 
-## 💡 What I'm Working On
-
-* 🤖 AI Agents & Agentic AI Systems
-* 🧠 Generative AI Applications
-* 📊 Machine Learning & Predictive Analytics
-* 🔍 Retrieval-Augmented Generation (RAG)
-* 📈 Data Science & Business Intelligence
-* ⚙️ Workflow Automation using AI
-
-## 🚀 Featured Projects
-
-* **FORESIGHT** – Enterprise Demand & Inventory Intelligence Platform
-* **ForecastIQ** – AI Marketing Forecasting & Budget Optimization Platform
-* **AI Resume Analyzer** – ATS Resume Analysis using Google Gemini
-* **Smart Document Q&A** – RAG-based PDF Chat Assistant
-* **Student Performance Prediction** – Machine Learning Project
-
-## 🛠️ Tech Stack
-
-**Languages**
-
-* Python
-* SQL
-* JavaScript
-* HTML
-* CSS
-
-**AI & Machine Learning**
-
-* Machine Learning
-* Generative AI
-* Google Gemini API
-* Prompt Engineering
-* RAG
-* LangChain
-* AI Agents
-
-**Frameworks & Tools**
-
-* Streamlit
-* React
-* Node.js
-* MongoDB
-* Power BI
-* Git & GitHub
-* VS Code
-
-## 🌱 Currently Learning
-
-* Advanced Agentic AI
-* Multi-Agent Systems
+* Agentic AI & Multi-Agent Systems
 * LLM Engineering
-* Production AI Applications
-* AI Workflow Automation
+* RAG Applications
 
-## 🤝 Open to Collaborate
+### 🛠️ Tech Stack
 
-I'm always interested in collaborating on:
+**Python • SQL • JavaScript • Machine Learning • LangChain • Gemini API • Streamlit • Power BI • Git**
 
-* AI Projects
-* Machine Learning
-* Data Science
-* Open Source
-* Generative AI
-* Hackathons
+### 🚀 Featured Projects
 
-## 📫 Connect With Me
+* FORESIGHT
+* ForecastIQ
+* AI Resume Analyzer
+* Smart Document Q&A (RAG)
 
-* LinkedIn: https://www.linkedin.com/in/rohindth0883/
+### 📫 Connect
+
 * GitHub: https://github.com/rohindth-08
+* LinkedIn: https://www.linkedin.com/in/rohindth0883/
 
----
-
-⭐ *Building AI solutions that create real-world impact.*
 
